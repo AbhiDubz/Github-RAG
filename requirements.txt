@@ -1,0 +1,7 @@
+llama-index-core>=0.12
+llama-index-embeddings-huggingface>=0.5
+llama-index-llms-ollama>=0.5
+streamlit>=1.36
+
+# Dev
+pytest>=8.0
